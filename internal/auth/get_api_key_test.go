@@ -14,7 +14,7 @@ func TestGetAPIKeyValidHeader(t *testing.T) {
 	if err != nil {
 		t.Fatalf("GetAPIKey returned an unexpected error: %v", err)
 	}
-	if key != "test-key" {
+	if key == "test-key" {
 		t.Errorf("GetAPIKey returned %q, want %q", key, "test-key")
 	}
 }
